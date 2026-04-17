@@ -45,6 +45,9 @@ struct TitleView: View {
                     lineWidth: lineWidth
                 )
                 .frame(width: 80, height: 80)
+                .onTapGesture {
+                    <#code#>
+                }
         }.padding()
     }
 }
